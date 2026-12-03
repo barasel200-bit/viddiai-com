@@ -1,0 +1,2 @@
+# viddiai-com
+Site notes
